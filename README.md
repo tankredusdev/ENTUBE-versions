@@ -20,6 +20,18 @@ signature ne correspond pas est refusée.
   vidéos, les collections. Glissez un fichier ou un dossier sur la fenêtre : il
   y entre, sans doublon. Pochettes, étiquettes et paroles se retrouvent en
   ligne en un clic.
+- **Pages d'artiste** : son image en grand, son logo, et la page dans la couleur
+  de l'image ; albums, titres, clips, membres et infos au même endroit. Fonds,
+  bannières et photos se cherchent sur Fanart.tv et TheAudioDB, pour un artiste
+  ou pour tous, et se recadrent sans toucher aux fichiers.
+- **Jeux vidéo** : une bibliothèque par console, avec fiches, captures et
+  bandes-annonces ; « Jouer » lance les jeux PC et les émulateurs installés, et
+  compte le temps de jeu ; un mode grand écran à la manette. Les images rangées
+  avec les ROM (Skraper, ES-DE, Batocera, RetroArch, LaunchBox) servent telles
+  quelles.
+- **Photos et livres audio** : photos par mois et par albums, avec retouche
+  rapide qui garde l'original ; livres avec chapitres, vitesse et minuteur.
+- **Ranger pas à pas** : vérifier, retrouver, enlever les doublons, compléter.
 - **Écouter et regarder** : la lecture continue pendant qu'on navigue, avec un
   mini-lecteur ; une file de lecture, l'aléatoire, la répétition ; un lecteur
   à détacher dans sa propre fenêtre, toujours au premier plan si l'on veut ;
